@@ -1,4 +1,4 @@
-# 文件生成时间: 2026.12.17 06:22:49 UTC
+# 文件生成时间: 2026.12.19 05:35:52 UTC
 h3://8.8.8.8/dns-query
 
 
@@ -21,7 +21,6 @@ h3://8.8.8.8/dns-query
 [/0006111xtz2.shop/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0006266.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/00063.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/000678.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/000700.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/000714.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/000793.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -145,7 +144,6 @@ h3://8.8.8.8/dns-query
 [/0123.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0123456789.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0123f.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/0127.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0135135.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/01368.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0138.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -170,7 +168,6 @@ h3://8.8.8.8/dns-query
 [/01jinhua.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/01jzw.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/01p6xc08451.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/01pxzw0737.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/01rv.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/01skjj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/01studio.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -230,7 +227,6 @@ h3://8.8.8.8/dns-query
 [/021zsb.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/022003.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0222.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/0229.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/022china.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/022meishu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/022s.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -722,7 +718,6 @@ h3://8.8.8.8/dns-query
 [/0771.tv/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/07712008.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/07715555555.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/0771cts.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0771cyts.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0771rc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0772fang.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -839,9 +834,7 @@ h3://8.8.8.8/dns-query
 [/096.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0962xb24260.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0972xxg.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/0979.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0991dj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/0992.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/09aag016266.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/09e12x16370.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/09game.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -877,7 +870,6 @@ h3://8.8.8.8/dns-query
 [/0de41y26132.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0dian8.org/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0dmhu412466.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/0dou490764.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0dt83e18342.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0du.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/0du4br04412.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -3015,7 +3007,6 @@ h3://8.8.8.8/dns-query
 [/2handsmt.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2haohr.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2heng.xin/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/2hu.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2hua.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2i1i.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2ibook.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -3067,7 +3058,6 @@ h3://8.8.8.8/dns-query
 [/2tubaobao.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2tx.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2umj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/2uroz.info/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2v8d.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2v9t3xf9z2.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/2w.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -3861,7 +3851,6 @@ h3://8.8.8.8/dns-query
 [/39hd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/39health.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/39jks.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/39jz.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/39kan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/39meitu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/39mob.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -6484,7 +6473,6 @@ h3://8.8.8.8/dns-query
 [/69fd4a3dbd02f66c.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/69g.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/69mok.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/69shu.org/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/69shuba.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/69tianqi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/69xiu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -6781,7 +6769,6 @@ h3://8.8.8.8/dns-query
 [/76642464.cfd/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/766vd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/7676.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/767qkdj34u.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/767stock.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/76868.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/7688.net/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -12738,7 +12725,6 @@ h3://8.8.8.8/dns-query
 [/baijincdn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baijingapp.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baijob.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/baijunjz.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baijunyao.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baijus.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baijuyi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -13154,7 +13140,6 @@ h3://8.8.8.8/dns-query
 [/baoguangtai.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baohanghr.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baohebao.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/baohongbao.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baohuagroup.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baohuatravel.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/baohuaxia.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -16170,7 +16155,6 @@ h3://8.8.8.8/dns-query
 [/broadskytech.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/broadview-auto.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/broccoli.hk/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/brochef.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/bronzesoft.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/broqiang.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/brosmed.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -20924,7 +20908,6 @@ h3://8.8.8.8/dns-query
 [/chuangxinapi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/chuangxinoa.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/chuangxuan.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/chuangyebaba.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/chuangyehai.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/chuangyejia.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/chuangyetv.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -24837,7 +24820,6 @@ h3://8.8.8.8/dns-query
 [/cuggw.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/cugroup.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/cuhnj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/cui1000.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/cuihuan.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/cuijiahua.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/cuilai.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -25479,7 +25461,6 @@ h3://8.8.8.8/dns-query
 [/dadongwu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/dadou.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/daduoduo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/daduofa.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/dadushixiecheng.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/daerzhu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/daeshin-china.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -25884,7 +25865,6 @@ h3://8.8.8.8/dns-query
 [/daqihui.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/daqing8080.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/daqinnc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/daqiso.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/daqizhong.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/daqo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/daqqd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -26714,7 +26694,6 @@ h3://8.8.8.8/dns-query
 [/devotiongroup.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/devourad.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/devsapp.net/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/devsiki.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/devskyr.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/devui.design/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/devusa.djicdn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -29824,7 +29803,6 @@ h3://8.8.8.8/dns-query
 [/ecnu.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ecnuas.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ecnudec.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/eco-seavol.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eco-system.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ecodreamers.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ecoland-plan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -30652,7 +30630,6 @@ h3://8.8.8.8/dns-query
 [/enthalpy.space/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/entive.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/entstudy.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/enuomachinery.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/envi-ch.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/envisionagents.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/envisioncn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -30703,7 +30680,6 @@ h3://8.8.8.8/dns-query
 [/eonun.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eoof.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eooioo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/eoopoo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eooqoo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eoouoo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eoovoo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -31408,7 +31384,6 @@ h3://8.8.8.8/dns-query
 [/eyingchuang.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eyingyubao.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eyiwu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/eyiyoxz.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eyoodns.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eyoogo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/eyosc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -33115,7 +33090,6 @@ h3://8.8.8.8/dns-query
 [/fm960.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/fmbimg.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/fmcoprc.gov.mo/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/fmd360.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/fmetro.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/fmi33.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/fmjmm.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -33471,7 +33445,6 @@ h3://8.8.8.8/dns-query
 [/freemancn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/freemindworld.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/freemoban.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/freemudgame.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/freemypay.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/freeoa.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/freeovp.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -35544,6 +35517,7 @@ h3://8.8.8.8/dns-query
 [/geoidc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/geolong.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/geometryauto.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/geometryworkshopgames.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/geons.host/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/geosheen.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/geospatialsmart.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -35604,7 +35578,6 @@ h3://8.8.8.8/dns-query
 [/gexiaocloud.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/gexinda.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/gexing.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/gexing.me/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/gexings.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/gexingshuo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/gexingzipai.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -35838,7 +35811,6 @@ h3://8.8.8.8/dns-query
 [/ghoffice.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ghost-him.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ghost11.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/ghost32.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ghost64.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ghostchu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ghostoact.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -37088,7 +37060,6 @@ h3://8.8.8.8/dns-query
 [/groupjh.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/groupjx.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/grouplus.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/groupshenxi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/growatt.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/growful.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/growingio.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -40721,7 +40692,6 @@ h3://8.8.8.8/dns-query
 [/halobear.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/halomobi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/halopepper.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/halsplastics.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haluan2u.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haluoha.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haluolinks.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -40961,7 +40931,6 @@ h3://8.8.8.8/dns-query
 [/hao251.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hao268.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hao315.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/hao353.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hao360.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hao3gp.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hao5.net/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -40973,7 +40942,6 @@ h3://8.8.8.8/dns-query
 [/hao7188.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hao76.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hao774.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/haoad.org/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haoamc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haoappa.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haoayi.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -41114,7 +41082,6 @@ h3://8.8.8.8/dns-query
 [/haomaizhizao.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haomaku.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haomei-alu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/haomenke.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haomifi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haomingguan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haomo-tech.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -41148,7 +41115,6 @@ h3://8.8.8.8/dns-query
 [/haosf.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haoshangqi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haoshanxi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/haosheng168.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haoshengmall.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haoshengyin.org/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/haoshenqi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -42568,7 +42534,6 @@ h3://8.8.8.8/dns-query
 [/heygears.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heyi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heyiguoyuan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/heyimiao.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heyingcn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heyingedu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heyinshiliu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -42590,7 +42555,6 @@ h3://8.8.8.8/dns-query
 [/heythings-iot.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heytime.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heyuanxw.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/heyuedi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heyun100.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heyunnet.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/heywhale.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -44364,6 +44328,7 @@ h3://8.8.8.8/dns-query
 [/hotgamehl.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hotgopark.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hotiis.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/hotjk007.asia/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hotkidclub.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hotking.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/hotlcd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -47742,7 +47707,6 @@ h3://8.8.8.8/dns-query
 [/ieepa.org/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ieevchina.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/iefang.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/iefans.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ieforever.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/iegcom.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/iegourl.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -50835,7 +50799,6 @@ h3://8.8.8.8/dns-query
 [/jianpeicn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jianpian.info/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jianpu.net/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/jianpu6.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jianpu8.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jianpu99.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jianq.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -51821,7 +51784,6 @@ h3://8.8.8.8/dns-query
 [/jitaba.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jitabang.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jitadaren.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/jitadog.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jitailian.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jitaivalve.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jitangcn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -52682,7 +52644,6 @@ h3://8.8.8.8/dns-query
 [/joyi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/joyinchem.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/joying.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/joyingbox.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/joyingtrip.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/joyinpharma.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/joyintour.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -53128,7 +53089,6 @@ h3://8.8.8.8/dns-query
 [/jskuajing.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jskunquan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jskwt.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/jskxjl.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jslcjt.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jsldweb.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/jsldxcl.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -54748,7 +54708,6 @@ h3://8.8.8.8/dns-query
 [/kanyouxi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kanyouxi.tv/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kanyun.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/kanzhekou.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kanzhun.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kanzuixian.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kao100.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -55562,7 +55521,6 @@ h3://8.8.8.8/dns-query
 [/kkkwww.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kkkxj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kklxj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/kkmar.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kkmh.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kkmicro.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/kkmm.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -57290,7 +57248,6 @@ h3://8.8.8.8/dns-query
 [/lcdfans.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lcdhome.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lcdtz.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/lcdushi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lcdwiki.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lcdzsww.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lcenn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -57304,7 +57261,6 @@ h3://8.8.8.8/dns-query
 [/lcgjcj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lcgod.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lchdf.work/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/lchfunv.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lchot.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lchzzs.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lciuyou.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -59559,7 +59515,6 @@ h3://8.8.8.8/dns-query
 [/loodd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/looeen.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/looeo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/looeoo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/loogoo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/loohuo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/looioo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -59814,7 +59769,6 @@ h3://8.8.8.8/dns-query
 [/lslgzn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lsmaps.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lsmtjy.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/lsmzt.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lsnm.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lsoos.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lsplayer.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -59911,7 +59865,6 @@ h3://8.8.8.8/dns-query
 [/lttconn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lttmgc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lttvip.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/ltwkw.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ltwy.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ltxbbs.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ltxhglass.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -60252,7 +60205,6 @@ h3://8.8.8.8/dns-query
 [/lvkcn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lvke.wiki/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lvkhouse.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/lvkun.site/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lvluowang.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lvlvlvyou.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lvmae.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -60387,6 +60339,7 @@ h3://8.8.8.8/dns-query
 [/lxny.vip/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lxq7t234u.shop/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lxqrmyy.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/lxqskj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lxrcsc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lxsales.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/lxsec.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -64376,7 +64329,6 @@ h3://8.8.8.8/dns-query
 [/mycaidan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/mycaigou.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/mycaijing.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/mycall.click/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/mycar58.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/mycaraok.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/mycarbar.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -64757,7 +64709,6 @@ h3://8.8.8.8/dns-query
 [/naaln.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nabel.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nabluemedia.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/naboyi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nabucuo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nac88.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nachuan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -65114,7 +65065,6 @@ h3://8.8.8.8/dns-query
 [/nbmzyy.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nbnnn.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nbocc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/nbocqdm.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nbosco.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nbpathcent.org/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nbpmia.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -65440,7 +65390,6 @@ h3://8.8.8.8/dns-query
 [/neusoft.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/neusoftmedical.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/neutrontek.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/neux.studio/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nevem.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/new-elegance.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/new-mobi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -66775,7 +66724,6 @@ h3://8.8.8.8/dns-query
 [/nnwb.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nnwhg.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nnwilking.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/nnwitkey.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nnwk.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nnwow.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/nnwrxd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -67767,7 +67715,6 @@ h3://8.8.8.8/dns-query
 [/oldmantvg.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/oldpan.me/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ole-vod.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/olecn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/oleoad.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/oli-wolong.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/oliannews.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -70012,7 +69959,6 @@ h3://8.8.8.8/dns-query
 [/ponytestsz.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/pooban.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/pooeoo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/poofoo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/pooioo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/pook.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/pookcdn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -70088,7 +70034,6 @@ h3://8.8.8.8/dns-query
 [/posyn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/poszjia.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/potalapalace.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/potassiumnitrate-zx.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/potensic.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/potevio.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/potianji.net/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -70400,7 +70345,6 @@ h3://8.8.8.8/dns-query
 [/psb888.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/psbc-ubank.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/psbc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/psc4d.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/pscddos.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/psd1403.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/psd8.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -71563,7 +71507,6 @@ h3://8.8.8.8/dns-query
 [/qijishu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qijiyun.vip/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qijizuopin.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/qijuan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qijucn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qikan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qikanchina.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -71689,7 +71632,6 @@ h3://8.8.8.8/dns-query
 [/qingguo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qinghaigames.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qinghaihuaer.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/qinghe-sh.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qinghe.tv/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qinghedaxue.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qinghua.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -72097,7 +72039,6 @@ h3://8.8.8.8/dns-query
 [/qkhg.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qking.ink/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qkisp.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/qkixeld.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qkkj88.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qkkjd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qkl234.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -72658,7 +72599,6 @@ h3://8.8.8.8/dns-query
 [/qudayun.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qudingshui.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qudong.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/qudong51.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qudong9.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qudou100.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/qudushu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -73413,6 +73353,7 @@ h3://8.8.8.8/dns-query
 [/radleybagssaleuk.org/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/radnova.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/rafflesmedicalchina.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/ragbear.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ragdgs.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/rahisystems-cn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/raidc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -77543,6 +77484,7 @@ h3://8.8.8.8/dns-query
 [/shclkj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shcmer.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shcmhr.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/shcmnet.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shcngz.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shcsinfo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shcstheatre.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -78393,7 +78335,6 @@ h3://8.8.8.8/dns-query
 [/shoplazza.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shopnc.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shoppkk.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/shopplus.vip/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shoprobam.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shopscrm.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shopss.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -78929,7 +78870,6 @@ h3://8.8.8.8/dns-query
 [/shuqistat.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shuquge.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shuquge.la/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/shuquta.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shuquxs.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shuquzw.la/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/shuqw.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -81359,6 +81299,7 @@ h3://8.8.8.8/dns-query
 [/staticmeow.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/statics.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/staticsdd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/staticsim.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/staticsoe.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/staticsoem.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/staticswin.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -85848,7 +85789,6 @@ h3://8.8.8.8/dns-query
 [/tjculture.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/tjcyts.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/tjczjxsb.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/tjdeviser.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/tjdewy.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/tjdyf.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/tjeco-city.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -88272,6 +88212,7 @@ h3://8.8.8.8/dns-query
 [/ukvisacenterd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ulab360.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ulamps.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/ulanzistudio.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ulanzou.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ulapia.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ule.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -89848,7 +89789,6 @@ h3://8.8.8.8/dns-query
 [/voxlearning.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/voxpie.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/voycn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/vp6.co/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/vpabrand.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/vpal.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/vpalstatic.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -91736,7 +91676,6 @@ h3://8.8.8.8/dns-query
 [/wfswjt.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wfsydzxyy.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wfsyzx.net/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/wftihvn.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wfuyu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wfwzg.xyz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wfy.pub/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -92033,6 +91972,7 @@ h3://8.8.8.8/dns-query
 [/whmxrj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/whmylike.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/whmzkf.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/whmzwltech.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/whnewcando.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/whnfc.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/whnyd.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -93112,6 +93052,7 @@ h3://8.8.8.8/dns-query
 [/wp-china-yes.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wp-hz.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wpan123.com/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/wpassets-gamma.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wpbattery.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wpcsh.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/wpdaxue.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -95846,7 +95787,6 @@ h3://8.8.8.8/dns-query
 [/xinfenlei.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/xinfinite.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/xinfox.net/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/xinfree.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/xinfuhk.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/xinfushe.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/xinfuyouxi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -99765,7 +99705,6 @@ h3://8.8.8.8/dns-query
 [/yijia5.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yijiakao.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yijian-app.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/yijian119.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yijianjiexi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yijianlogo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yijianqutu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -101635,7 +101574,6 @@ h3://8.8.8.8/dns-query
 [/ysepay.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ysext.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ysfog.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/ysgang.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ysgfood.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ysghh.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/ysgtg.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -102685,7 +102623,6 @@ h3://8.8.8.8/dns-query
 [/yuzhenhai.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yuzhiguo.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yuzhike.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/yuzhong.biz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yuzhong.net/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yuzhongxxw.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/yuzhoua.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -103731,7 +103668,6 @@ h3://8.8.8.8/dns-query
 [/zeruns.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zerustech.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zesee.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/zeshengproject.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zeshengshun.online/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zeshengtecphar.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zesidasi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -105248,7 +105184,6 @@ h3://8.8.8.8/dns-query
 [/zhouxuanyu.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhouyi.biz/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhouyi.cc/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/zhouyi114.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhouyiapi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhouyiy.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhouyou360.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -105349,7 +105284,6 @@ h3://8.8.8.8/dns-query
 [/zhuchuang.club/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhudai.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhudianquan.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/zhufaner.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhufangdianping.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhuge.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zhuge888.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -106843,6 +106777,7 @@ h3://8.8.8.8/dns-query
 [/zp515.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zparking-tech.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zpascal.net/]https://120.53.53.53/dns-query quic://223.5.5.5
+[/zpath.vip/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zpb365.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zpc-cn.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zpcdi.com/]https://120.53.53.53/dns-query quic://223.5.5.5
@@ -106945,7 +106880,6 @@ h3://8.8.8.8/dns-query
 [/zs-nj.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zs-rh.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zs-united.com/]https://120.53.53.53/dns-query quic://223.5.5.5
-[/zs6y.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zs8q.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zs9.com/]https://120.53.53.53/dns-query quic://223.5.5.5
 [/zs91.com/]https://120.53.53.53/dns-query quic://223.5.5.5
